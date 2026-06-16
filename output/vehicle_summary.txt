@@ -1,0 +1,21 @@
+Brand: Unknown
+Type: Car
+Color: Orange
+
+Vehicle Number: NOREADABLETEXTDETECTED
+Plate Type: European
+Country: Unknown
+State: Not Applicable
+
+Damage Status: Damaged
+
+Primary Damage: Hood Damage
+Affected Parts:
+  - Hood
+  - Front Grille
+  - Front Bumper
+Severity: High
+Confidence: 95.0%
+
+Repair Recommendation: Evaluate Repair vs Replacement
+Reason: Severe hood deformation and front-end collision damage detected.

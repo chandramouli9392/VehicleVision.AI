@@ -1,0 +1,78 @@
+{
+    "timestamp": "2026-06-16 22:27:44",
+    "vehicle_info": {
+        "Brand": "Unknown",
+        "Model": "Unknown",
+        "Type": "Car",
+        "Color": "Orange",
+        "Orientation": "Front"
+    },
+    "registration_info": {
+        "Vehicle Number": "NOREADABLETEXTDETECTED",
+        "State Code": "Not Applicable",
+        "State Name": "Not Applicable",
+        "State": "Not Applicable",
+        "Country": "Unknown",
+        "Plate Type": "European"
+    },
+    "ocr_results": [
+        "No readable text detected."
+    ],
+    "damage_analysis": {
+        "status": "Damaged",
+        "primary_damage": "Hood Damage",
+        "primary_severity": "High",
+        "primary_confidence": 95.0,
+        "affected_parts": [
+            "Hood",
+            "Front Grille",
+            "Front Bumper"
+        ],
+        "damages": [
+            {
+                "type": "Hood Damage",
+                "severity": "High",
+                "confidence": 95.0,
+                "affected_parts": [
+                    "Hood"
+                ]
+            },
+            {
+                "type": "Bumper Damage",
+                "severity": "High",
+                "confidence": 81.3,
+                "affected_parts": [
+                    "Front Grille",
+                    "Front Bumper"
+                ]
+            }
+        ]
+    },
+    "inspection_summary": "The uploaded vehicle was successfully analyzed. A orange Unknown Car was detected in front view. Vehicle registration NOREADABLETEXTDETECTED (European plate) was detected. Hood deformation detected. The hood panel is bent or crumpled, indicating significant impact. OCR extracted limited text from the image.",
+    "repair_recommendation": {
+        "severity": "High",
+        "recommendation": "Evaluate Repair vs Replacement",
+        "message": "The vehicle has substantial damage. Compare repair costs with the vehicle's market value before proceeding.",
+        "reason": "Severe hood deformation and front-end collision damage detected.",
+        "estimated_actions": [
+            "Structural realignment",
+            "Major panel replacements",
+            "System diagnostics"
+        ],
+        "next_steps": [
+            "Obtain repair estimate",
+            "Consult insurance provider",
+            "Compare repair cost with vehicle value"
+        ],
+        "marketplace_resources": [
+            "AutoTrader",
+            "Cars.com",
+            "Carvana",
+            "CarGurus"
+        ],
+        "repair_resources": [
+            "Certified Body Shop",
+            "Authorized Service Center"
+        ]
+    }
+}

@@ -1,0 +1,8 @@
+--- REGISTRATION PLATE TEXT ---
+Vehicle Number: NOREADABLETEXTDETECTED
+State Code: Not Applicable
+State: Not Applicable
+Country: Unknown
+
+--- GENERAL TEXT EXTRACTED ---
+No readable text detected.

@@ -1,0 +1,7 @@
+streamlit>=1.30.0
+opencv-python>=4.8.0.0
+numpy>=1.24.0
+pillow>=10.0.0
+pytesseract>=0.3.10
+ultralytics>=8.1.0
+reportlab>=4.0.0
